@@ -2,9 +2,9 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "02:49:25 PM 04-12-2026",
-  "total_matches": 61,
-  "live_matches": 1,
+  "last_updated": "04-12-2026 16:04",
+  "total_matches": 60,
+  "live_matches": 0,
   "upcoming_matches": 60,
   "message": {
     "notice": "Headers are dynamic per stream. Please check the 'playback' field for specific 'licence' and 'headers'."
@@ -21,141 +21,7 @@
     "ALL_IN_ONE": "ON",
     "SERVER_STATUS": "NORMAL"
   },
-  "live": [
-    {
-      "type": "customentity",
-      "_translationId": "71c3402e-f31b-461c-bbd2-c981a2488ff3",
-      "_entityId": "cda25f46-0b97-4366-8388-bf4c4618c1a6",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/namibia-v-uganda-2nd-innings",
-      "slug": "namibia-v-uganda-2nd-innings",
-      "title": "Namibia v Uganda (2nd Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "68d2b7b3-6ed3-4d7f-b418-5259917fd44b",
-          "_entityId": "fa5ab9c8-338f-48a0-9891-93b90c1856d4",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276088",
-          "title": "Namibia vs Uganda - Match 2 - 12/4/2026",
-          "slug": "match-276088",
-          "neutralSlug": "match-276088",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276088",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276088",
-            "teamA": "Namibia",
-            "teamB": "Uganda",
-            "teamAid": "20",
-            "teamBid": "29",
-            "teamAshort": "NAM",
-            "teamBshort": "UGA",
-            "stage": "League",
-            "matchDateLocal": "12/4/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 2",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "namibia-vs-uganda",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "f850f654-be0d-4fdf-8145-9930a967bb33",
-        "workflow": "LIVE",
-        "videoStatus": "Live",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-04T07:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-04T07:12:49.042Z",
-      "contentDate": "2026-11-17T09:24:28.622Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match2 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/dvy6w6nklyllqukh4xy7",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/dvy6w6nklyllqukh4xy7",
-        "format": "jpg",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match2-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match2-1"
-      },
-      "entityCode": "video",
-      "playback": {
-        "Status_code": 302,
-        "create_date": "Friday, December 4, 2026, 12:49:25 PM",
-        "expire_date": "Friday, December 4, 2026, 8:49:28 PM",
-        "headers": [
-          "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "Referer: https://www.icc-cricket.com/",
-          "Origin: https://www.icc-cricket.com"
-        ],
-        "audioTracks": [
-          {
-            "id": "primary",
-            "displayName": "English"
-          }
-        ],
-        "is_redirect": true,
-        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796397568~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=947f6bc3d92bad6f5dbf98f755aff9c8fb285d781f0daa9613860924ea9dbe3c/manifest.mpd?vcfilter=f850f654-be0d-4fdf-8145-9930a967bb33&",
-        "keys": {
-          "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "jwk": {
-            "keys": [
-              {
-                "kty": "oct",
-                "k": "mGn4BLoY1-UIy_94GCkiHA",
-                "kid": "Ob0wLN7tNxCon7AE0jKrZw"
-              }
-            ],
-            "type": "temporary"
-          }
-        }
-      }
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "type": "customentity",
