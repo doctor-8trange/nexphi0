@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 05-12-2026 08:34
+#DATE:- 05-12-2026 11:49
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
 #EXTINF:-1 tvg-id="97fcb013-94b2-446e-8ab1-7334e684eaf5" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/gqpagm52zjvcmqpvourp" tvg-lang="English" group-title="Cricket",English | Kuwait v Canada (1st Innings)
@@ -12,7 +12,7 @@
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796468668~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=d74d434bb7ba04a3cc0e313e6cb131fc0f1f0a5ed5cdec74930a7da856f4ad1d/manifest.mpd?vcfilter=97fcb013-94b2-446e-8ab1-7334e684eaf5&
-#EXTINF:-1 tvg-id="0f13644c-0516-4e96-bf26-f0b047c371d1" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/ansmhbst0lqtmylodxtf" tvg-lang="English" group-title="Cricket",English | United Arab Emirates v Jersey (1st Innings)
+#EXTINF:-1 tvg-id="ae0c7485-6962-478b-a0dd-5377f50c61ae" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/axgirlizvq4hrgbmhbfw" tvg-lang="English" group-title="Cricket",English | United Arab Emirates v Jersey (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -21,4 +21,4 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796468670~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=0070a59f5d3688b9d0c45ccaaa9d81d5d4bc96e5377c9f30e7da6d43ec28df3b/manifest.mpd?vcfilter=0f13644c-0516-4e96-bf26-f0b047c371d1&
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796480368~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=433f0d5627e14d819075f406d4cc7a4e229bcf57572f4a5c845177b0d3d5e1d0/manifest.mpd?vcfilter=ae0c7485-6962-478b-a0dd-5377f50c61ae&
