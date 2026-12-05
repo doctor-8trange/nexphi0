@@ -2,9 +2,9 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "12:34:26 PM 05-12-2026",
-  "total_matches": 59,
-  "live_matches": 2,
+  "last_updated": "01:34:26 PM 05-12-2026",
+  "total_matches": 58,
+  "live_matches": 1,
   "upcoming_matches": 57,
   "message": {
     "notice": "Headers are dynamic per stream. Please check the 'playback' field for specific 'licence' and 'headers'."
@@ -22,139 +22,6 @@
     "SERVER_STATUS": "NORMAL"
   },
   "live": [
-    {
-      "type": "customentity",
-      "_translationId": "d55d05a7-82e1-42c9-aeab-36fe8eb114e5",
-      "_entityId": "5bca10bf-da68-4f6f-8281-9e368c0cb742",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/united-arab-emirates-v-jersey-2nd-innings",
-      "slug": "united-arab-emirates-v-jersey-2nd-innings",
-      "title": "United Arab Emirates v Jersey (2nd Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "f01c4706-bd63-46c1-848e-a890a2362188",
-          "_entityId": "bfee35d5-50a5-4473-bc49-76de2a6c6acb",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276089",
-          "title": "United Arab Emirates vs Jersey - Match 3 - 12/5/2026",
-          "slug": "match-276089",
-          "neutralSlug": "match-276089",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276089",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276089",
-            "teamA": "United Arab Emirates",
-            "teamB": "Jersey",
-            "teamAid": "21",
-            "teamBid": "1481",
-            "teamAshort": "UAE",
-            "teamBshort": "JSY",
-            "stage": "League",
-            "matchDateLocal": "12/5/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 3",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "united-arab-emirates-vs-jersey",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "ae0c7485-6962-478b-a0dd-5377f50c61ae",
-        "workflow": "LIVE",
-        "videoStatus": "Live",
-        "videoEstimatedDuration": "17700000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-05T06:20:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-05T06:14:35.051Z",
-      "contentDate": "2026-11-17T09:26:25.758Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match3 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/axgirlizvq4hrgbmhbfw",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/axgirlizvq4hrgbmhbfw",
-        "format": "jpg",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match3-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match3-1"
-      },
-      "entityCode": "video",
-      "playback": {
-        "Status_code": 302,
-        "create_date": "Saturday, December 5, 2026, 11:49:26 AM",
-        "expire_date": "Saturday, December 5, 2026, 7:49:28 PM",
-        "headers": [
-          "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "Referer: https://www.icc-cricket.com/",
-          "Origin: https://www.icc-cricket.com"
-        ],
-        "audioTracks": [
-          {
-            "id": "primary",
-            "displayName": "English"
-          }
-        ],
-        "is_redirect": true,
-        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796480368~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=433f0d5627e14d819075f406d4cc7a4e229bcf57572f4a5c845177b0d3d5e1d0/manifest.mpd?vcfilter=ae0c7485-6962-478b-a0dd-5377f50c61ae&",
-        "keys": {
-          "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "jwk": {
-            "keys": [
-              {
-                "kty": "oct",
-                "k": "mGn4BLoY1-UIy_94GCkiHA",
-                "kid": "Ob0wLN7tNxCon7AE0jKrZw"
-              }
-            ],
-            "type": "temporary"
-          }
-        }
-      }
-    },
     {
       "type": "customentity",
       "_translationId": "87f0e3d8-da5a-40e0-861f-0671677ecb2a",
