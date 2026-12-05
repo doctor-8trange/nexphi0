@@ -2,10 +2,10 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "01:34:26 PM 05-12-2026",
-  "total_matches": 58,
+  "last_updated": "01:49:26 PM 05-12-2026",
+  "total_matches": 57,
   "live_matches": 1,
-  "upcoming_matches": 57,
+  "upcoming_matches": 56,
   "message": {
     "notice": "Headers are dynamic per stream. Please check the 'playback' field for specific 'licence' and 'headers'."
   },
@@ -3834,108 +3834,6 @@
         "overriddenFormats": [],
         "slug": "match-21-nepali-commentary-2nd-innings",
         "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/match-21-nepali-commentary-2nd-innings"
-      },
-      "entityCode": "video"
-    },
-    {
-      "type": "customentity",
-      "_translationId": "9b364341-43cb-414f-bbff-7b547079612f",
-      "_entityId": "000dd773-522f-480d-bc95-ed0ab886294e",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/jersey-v-canada-2nd-innings",
-      "slug": "jersey-v-canada-2nd-innings",
-      "title": "Jersey v Canada (2nd Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "8436a2e3-9e94-45fc-adf6-bab944948713",
-          "_entityId": "f708a3c6-1a54-4ef5-9e4a-4e54acf76f49",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276108",
-          "title": "Jersey vs Canada - Match 22 - 12/17/2026",
-          "slug": "match-276108",
-          "neutralSlug": "match-276108",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276108",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276108",
-            "teamA": "Jersey",
-            "teamB": "Canada",
-            "teamAid": "1481",
-            "teamBid": "12",
-            "teamAshort": "JSY",
-            "teamBshort": "CAN",
-            "stage": "League",
-            "matchDateLocal": "12/17/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 22",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "jersey-vs-canada",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "17803f19-f633-4730-8d0d-6523aa42139b",
-        "workflow": "LIVE",
-        "videoStatus": "Scheduled",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-17T07:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Ninad Jadhav",
-      "lastUpdatedDate": "2026-11-17T13:43:50.713Z",
-      "contentDate": "2026-11-17T13:43:50.713Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match22 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/meu2tmlxv2zymphz7vw4",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/meu2tmlxv2zymphz7vw4",
-        "format": "png",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match22-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match22-1"
       },
       "entityCode": "video"
     },
