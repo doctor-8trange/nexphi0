@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "01:04:25 PM 06-12-2026",
+  "last_updated": "01:19:27 PM 06-12-2026",
   "total_matches": 55,
   "live_matches": 3,
   "upcoming_matches": 52,
@@ -22,149 +22,6 @@
     "SERVER_STATUS": "NORMAL"
   },
   "live": [
-    {
-      "type": "customentity",
-      "_translationId": "23efd395-8e48-477b-b693-4dd52c9bf0c7",
-      "_entityId": "b940b439-3a3a-43bf-a28e-c3a0d7e8e954",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/italy-v-namibia-1st-innings",
-      "slug": "italy-v-namibia-1st-innings",
-      "title": "Italy v Namibia (1st Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "2e0c4086-b0ae-412e-b919-2f6078113a26",
-          "_entityId": "4ea5e8f5-8641-435e-acc0-819230cfb769",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276092",
-          "title": "Italy vs Namibia - Match 6 - 12/6/2026",
-          "slug": "match-276092",
-          "neutralSlug": "match-276092",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276092",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276092",
-            "teamA": "Italy",
-            "teamB": "Namibia",
-            "teamAid": "1298",
-            "teamBid": "20",
-            "teamAshort": "ITA",
-            "teamBshort": "NAM",
-            "stage": "League",
-            "matchDateLocal": "12/6/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 6",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "italy-vs-namibia",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "e6700d62-9e18-4063-8ed2-676ccf649116",
-          "_entityId": "0fe7c386-a144-4645-8d42-e64c58a06744",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/test",
-          "title": "test",
-          "slug": "test",
-          "neutralSlug": "test",
-          "externalSourceReference": [],
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "30b428fd-69e4-4309-82a8-b6dd027664b6",
-        "workflow": "LIVE",
-        "videoStatus": "Live",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-06T03:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "ugesh raj",
-      "lastUpdatedDate": "2026-12-06T03:07:12.322Z",
-      "contentDate": "2026-11-17T10:32:09.504Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match6",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/cdhnaadavyac4pqgq9xk",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/cdhnaadavyac4pqgq9xk",
-        "format": "jpg",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match6",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match6"
-      },
-      "entityCode": "video",
-      "playback": {
-        "Status_code": 302,
-        "create_date": "Sunday, December 6, 2026, 8:49:27 AM",
-        "expire_date": "Sunday, December 6, 2026, 4:49:29 PM",
-        "headers": [
-          "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "Referer: https://www.icc-cricket.com/",
-          "Origin: https://www.icc-cricket.com"
-        ],
-        "audioTracks": [
-          {
-            "id": "primary",
-            "displayName": "English"
-          }
-        ],
-        "is_redirect": true,
-        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796555969~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=9ddba372efc0967cb011985f4b938ace31a6a188999cffaaf3bde650d0fd13ca/manifest.mpd?vcfilter=30b428fd-69e4-4309-82a8-b6dd027664b6&",
-        "keys": {
-          "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "jwk": {
-            "keys": [
-              {
-                "kty": "oct",
-                "k": "mGn4BLoY1-UIy_94GCkiHA",
-                "kid": "Ob0wLN7tNxCon7AE0jKrZw"
-              }
-            ],
-            "type": "temporary"
-          }
-        }
-      }
-    },
     {
       "type": "customentity",
       "_translationId": "e321f257-9220-4598-8f79-125049224aeb",
@@ -428,6 +285,139 @@
         ],
         "is_redirect": true,
         "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796569470~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=c7d720c24af032ab07b3ff0351c5de151cb2bf5340bc12c18dcd8a54c250cb25/manifest.mpd?vcfilter=c6bd2e1c-8520-469d-a7bd-ec36e8ec3640&",
+        "keys": {
+          "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
+          "jwk": {
+            "keys": [
+              {
+                "kty": "oct",
+                "k": "mGn4BLoY1-UIy_94GCkiHA",
+                "kid": "Ob0wLN7tNxCon7AE0jKrZw"
+              }
+            ],
+            "type": "temporary"
+          }
+        }
+      }
+    },
+    {
+      "type": "customentity",
+      "_translationId": "ab4679b0-826c-4a0d-9156-070ffb5f3acd",
+      "_entityId": "b19c9973-1c3b-46d7-8bf3-ad614698d235",
+      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/italy-v-namibia-2nd-innings",
+      "slug": "italy-v-namibia-2nd-innings",
+      "title": "Italy v Namibia (2nd Innings)",
+      "tags": [
+        {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
+        {
+          "_translationId": "2e0c4086-b0ae-412e-b919-2f6078113a26",
+          "_entityId": "4ea5e8f5-8641-435e-acc0-819230cfb769",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276092",
+          "title": "Italy vs Namibia - Match 6 - 12/6/2026",
+          "slug": "match-276092",
+          "neutralSlug": "match-276092",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "match-276092",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "matchId": "276092",
+            "teamA": "Italy",
+            "teamB": "Namibia",
+            "teamAid": "1298",
+            "teamBid": "20",
+            "teamAshort": "ITA",
+            "teamBshort": "NAM",
+            "stage": "League",
+            "matchDateLocal": "12/6/2026",
+            "matchType": "ODI",
+            "matchNumber": "Match 6",
+            "seriesId": "15866",
+            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
+            "seriesType": "Tournament",
+            "tourId": "12806",
+            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "seoName": "italy-vs-namibia",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "match"
+          },
+          "fields": []
+        }
+      ],
+      "fields": {
+        "videoId": "ca1b4917-62c5-4197-9200-7049ba030a1b",
+        "workflow": "LIVE",
+        "videoStatus": "Live",
+        "videoEstimatedDuration": "12660000",
+        "v_has_data": true,
+        "scheduledStartTime": "2026-12-06T07:44:00Z",
+        "offer": "Registered",
+        "type": "Event",
+        "countryRestrictions": {
+          "listType": "blacklist",
+          "countries": [
+            "IN"
+          ]
+        }
+      },
+      "createdBy": "icc-forge-diva-connector-worker-client",
+      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
+      "lastUpdatedDate": "2026-12-06T07:43:22.183Z",
+      "contentDate": "2026-11-17T10:32:38.104Z",
+      "featured": 0,
+      "thumbnail": {
+        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match6 (1)",
+        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/jqispjlarfvbdwvpmib3",
+        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/jqispjlarfvbdwvpmib3",
+        "format": "jpg",
+        "overriddenFormats": [],
+        "slug": "icc26-cwcq-play-off-nep-dec-match6-1",
+        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match6-1"
+      },
+      "entityCode": "video",
+      "playback": {
+        "Status_code": 302,
+        "create_date": "Sunday, December 6, 2026, 1:19:25 PM",
+        "expire_date": "Sunday, December 6, 2026, 9:19:26 PM",
+        "headers": [
+          "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "Referer: https://www.icc-cricket.com/",
+          "Origin: https://www.icc-cricket.com"
+        ],
+        "audioTracks": [
+          {
+            "id": "primary",
+            "displayName": "English"
+          }
+        ],
+        "is_redirect": true,
+        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796572166~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=dc615a2629491812b7cae198a0397c79ff59364da480d3aa795cfaf55b52d3b7/manifest.mpd?vcfilter=ca1b4917-62c5-4197-9200-7049ba030a1b&",
         "keys": {
           "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
           "jwk": {
