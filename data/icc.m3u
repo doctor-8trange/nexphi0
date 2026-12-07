@@ -1,8 +1,8 @@
 #EXTM3U
-#DATE:- 07-12-2026 08:34
+#DATE:- 07-12-2026 12:34
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#EXTINF:-1 tvg-id="932ed632-bac3-4a13-9ec9-0b65789ddb99" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/q9yw0bukblvfpaiizwfy" tvg-lang="English" group-title="Cricket",English | Canada v United Arab Emirates (1st Innings)
+#EXTINF:-1 tvg-id="bbc6b4a5-14d3-4099-92d9-366feda885fa" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/frcsqltnt81k9dv5hug2" tvg-lang="English" group-title="Cricket",English | Kuwait v Jersey (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -11,8 +11,8 @@
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796641468~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3882579d338638bbd5f259c4c725d9e0f6d74414d33043b276a280e07b13029c/manifest.mpd?vcfilter=932ed632-bac3-4a13-9ec9-0b65789ddb99&
-#EXTINF:-1 tvg-id="8f90cfea-030a-4712-be47-8247587335cd" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/wsris2qyuqzdmjmxeqwa" tvg-lang="English" group-title="Cricket",English | Kuwait v Jersey (1st Innings)
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796655871~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=284f9e5592abbe9d05676838f3a25912be7147b5b1f72ce0c8f8f0d5462c320e/manifest.mpd?vcfilter=bbc6b4a5-14d3-4099-92d9-366feda885fa&
+#EXTINF:-1 tvg-id="925a6559-1218-419c-b9f5-c14862a48d1b" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/xbm3cdkaodeqin9afojs" tvg-lang="English" group-title="Cricket",English | Canada v United Arab Emirates (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -21,4 +21,4 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796641471~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=25f396380810d974ea9325d5d51eaf16258fcfe7843e808686daac143092fc9c/manifest.mpd?vcfilter=8f90cfea-030a-4712-be47-8247587335cd&
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796655869~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=8686960a19d2a7b91ee6e113b87b89f96c214746084dc480c8e6763718fa1209/manifest.mpd?vcfilter=925a6559-1218-419c-b9f5-c14862a48d1b&
