@@ -2,10 +2,10 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "12:34:31 PM 07-12-2026",
-  "total_matches": 47,
+  "last_updated": "12:49:25 PM 07-12-2026",
+  "total_matches": 45,
   "live_matches": 2,
-  "upcoming_matches": 45,
+  "upcoming_matches": 43,
   "message": {
     "notice": "Headers are dynamic per stream. Please check the 'playback' field for specific 'licence' and 'headers'."
   },
@@ -3574,108 +3574,6 @@
     },
     {
       "type": "customentity",
-      "_translationId": "0f4b2c05-5d23-4ad5-ba4a-e3fee85577e6",
-      "_entityId": "cd5ec58e-9ab0-4955-a5b6-1ff37f659946",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/uganda-v-united-arab-emirates-2nd-innings",
-      "slug": "uganda-v-united-arab-emirates-2nd-innings",
-      "title": "Uganda v United Arab Emirates (2nd Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "86aa0b41-9428-4d7f-88f2-5e0e5b9dee04",
-          "_entityId": "4265c8b4-e5de-4fdf-ae25-380600c0c550",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276110",
-          "title": "Uganda vs United Arab Emirates - Match 24 - 12/18/2026",
-          "slug": "match-276110",
-          "neutralSlug": "match-276110",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276110",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276110",
-            "teamA": "Uganda",
-            "teamB": "United Arab Emirates",
-            "teamAid": "29",
-            "teamBid": "21",
-            "teamAshort": "UGA",
-            "teamBshort": "UAE",
-            "stage": "League",
-            "matchDateLocal": "12/18/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 24",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "uganda-vs-united-arab-emirates",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "54b97764-7de2-46b3-af57-7976b4267c3e",
-        "workflow": "LIVE",
-        "videoStatus": "Scheduled",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-18T07:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Ninad Jadhav",
-      "lastUpdatedDate": "2026-11-17T13:47:42.329Z",
-      "contentDate": "2026-11-17T13:47:42.329Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match24 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/hoh4gulhcbnvz51wevp6",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/hoh4gulhcbnvz51wevp6",
-        "format": "png",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match24-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match24-1"
-      },
-      "entityCode": "video"
-    },
-    {
-      "type": "customentity",
       "_translationId": "eb89976a-0e2a-498c-b8d8-9c1f1777369b",
       "_entityId": "dcfb7f7b-0571-42d3-8c53-c344c93b0abf",
       "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/namibia-v-united-arab-emirates-1st-innings-nepali",
@@ -3875,108 +3773,6 @@
         "overriddenFormats": [],
         "slug": "icc26-cwcq-play-off-nep-dec-match26",
         "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match26"
-      },
-      "entityCode": "video"
-    },
-    {
-      "type": "customentity",
-      "_translationId": "2ae6692a-1de9-4571-9c01-27869a75bdc9",
-      "_entityId": "fad93822-31e7-46c6-bc23-a9ed683adff8",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/namibia-v-united-arab-emirates-1st-innings",
-      "slug": "namibia-v-united-arab-emirates-1st-innings",
-      "title": "Namibia v United Arab Emirates (1st Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "f7b08eca-ddf2-425c-9440-296da5c9480d",
-          "_entityId": "ec360921-7bce-4308-b120-9d6c86cfa3b4",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276111",
-          "title": "Namibia vs United Arab Emirates - Match 25 - 12/20/2026",
-          "slug": "match-276111",
-          "neutralSlug": "match-276111",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276111",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276111",
-            "teamA": "Namibia",
-            "teamB": "United Arab Emirates",
-            "teamAid": "20",
-            "teamBid": "21",
-            "teamAshort": "NAM",
-            "teamBshort": "UAE",
-            "stage": "League",
-            "matchDateLocal": "12/20/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 25",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "namibia-vs-united-arab-emirates",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "f1f36fe8-48bf-40f6-aa80-a35f83df778c",
-        "workflow": "LIVE",
-        "videoStatus": "Scheduled",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-20T03:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Ninad Jadhav",
-      "lastUpdatedDate": "2026-11-17T13:50:24.406Z",
-      "contentDate": "2026-11-17T13:50:24.406Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match25",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/ndkaxcen0kb95zehh0im",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/ndkaxcen0kb95zehh0im",
-        "format": "png",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match25",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match25"
       },
       "entityCode": "video"
     },
