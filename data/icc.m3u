@@ -1,8 +1,8 @@
 #EXTM3U
-#DATE:- 09-12-2026 11:04
+#DATE:- 09-12-2026 12:34
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#EXTINF:-1 tvg-id="a334b73e-f39b-4f2a-b19f-44b2e4b266e7" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/eu4dgr4jb5u0v0j12xwx" tvg-lang="English" group-title="Cricket",English | Jersey v Uganda (1st Innings)
+#EXTINF:-1 tvg-id="2e1d919a-c048-4eac-801c-210d30ec565b" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/fgbk7p0b1onqirjovbz0" tvg-lang="English" group-title="Cricket",English | Jersey v Uganda (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -11,8 +11,8 @@
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796814266~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=4b70dc178344827b40e840677d102bba080d232b6bb28280c0d33937e8700b1b/manifest.mpd?vcfilter=a334b73e-f39b-4f2a-b19f-44b2e4b266e7&
-#EXTINF:-1 tvg-id="f9629d66-16fe-471c-b4a2-2fdc199893a2" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/mt1dvdbmhfmlslgg5oea" tvg-lang="English" group-title="Cricket",English | Canada v Italy (1st Innings)
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796828667~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=604417efc5338eba7d859969f7386a71be3d0aa141a09536200e86a99823ef36/manifest.mpd?vcfilter=2e1d919a-c048-4eac-801c-210d30ec565b&
+#EXTINF:-1 tvg-id="716dd9e3-6df0-48f4-b90b-82549b80150e" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/rh8kqgekwasanz2ykxcb" tvg-lang="English" group-title="Cricket",English | Canada v Italy (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -21,4 +21,4 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796814269~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=2f03be5e438b56630f7b156b156ebf697de9066f1264450eb729f332af6d9c1a/manifest.mpd?vcfilter=f9629d66-16fe-471c-b4a2-2fdc199893a2&
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796828670~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=e854254d321235b3f04c1a250d8ee2233d3096f14d91a8c640ff35d28305ffc7/manifest.mpd?vcfilter=716dd9e3-6df0-48f4-b90b-82549b80150e&
