@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "11:04:25 AM 09-12-2026",
+  "last_updated": "12:34:31 PM 09-12-2026",
   "total_matches": 40,
   "live_matches": 2,
   "upcoming_matches": 38,
@@ -24,11 +24,11 @@
   "live": [
     {
       "type": "customentity",
-      "_translationId": "0a27c13b-389d-404e-92ae-4f614faab274",
-      "_entityId": "f270ca86-da7e-4570-b92f-d818e5d01fd5",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/jersey-v-uganda-1st-innings",
-      "slug": "jersey-v-uganda-1st-innings",
-      "title": "Jersey v Uganda (1st Innings)",
+      "_translationId": "ecf08055-3c01-4967-858c-e11e2f0ffe5d",
+      "_entityId": "a618aa71-77b8-45f4-8106-774f0ee6124b",
+      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/jersey-v-uganda-2nd-innings",
+      "slug": "jersey-v-uganda-2nd-innings",
+      "title": "Jersey v Uganda (2nd Innings)",
       "tags": [
         {
           "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
@@ -93,12 +93,12 @@
         }
       ],
       "fields": {
-        "videoId": "a334b73e-f39b-4f2a-b19f-44b2e4b266e7",
+        "videoId": "2e1d919a-c048-4eac-801c-210d30ec565b",
         "workflow": "LIVE",
         "videoStatus": "Live",
-        "videoEstimatedDuration": "14400000",
+        "videoEstimatedDuration": "15600000",
         "v_has_data": true,
-        "scheduledStartTime": "2026-12-09T03:15:00Z",
+        "scheduledStartTime": "2026-12-09T06:55:00Z",
         "offer": "Registered",
         "type": "Event",
         "countryRestrictions": {
@@ -110,23 +110,23 @@
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
       "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-09T02:55:34.956Z",
-      "contentDate": "2026-11-17T11:35:45.169Z",
+      "lastUpdatedDate": "2026-12-09T06:55:38.349Z",
+      "contentDate": "2026-11-17T11:36:13.573Z",
       "featured": 0,
       "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match10",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/eu4dgr4jb5u0v0j12xwx",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/eu4dgr4jb5u0v0j12xwx",
+        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match10 (1)",
+        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/fgbk7p0b1onqirjovbz0",
+        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/fgbk7p0b1onqirjovbz0",
         "format": "jpg",
         "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match10",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match10"
+        "slug": "icc26-cwcq-play-off-nep-dec-match10-1",
+        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match10-1"
       },
       "entityCode": "video",
       "playback": {
         "Status_code": 302,
-        "create_date": "Wednesday, December 9, 2026, 8:34:24 AM",
-        "expire_date": "Wednesday, December 9, 2026, 4:34:26 PM",
+        "create_date": "Wednesday, December 9, 2026, 12:34:25 PM",
+        "expire_date": "Wednesday, December 9, 2026, 8:34:27 PM",
         "headers": [
           "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
           "Referer: https://www.icc-cricket.com/",
@@ -139,7 +139,7 @@
           }
         ],
         "is_redirect": true,
-        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796814266~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=4b70dc178344827b40e840677d102bba080d232b6bb28280c0d33937e8700b1b/manifest.mpd?vcfilter=a334b73e-f39b-4f2a-b19f-44b2e4b266e7&",
+        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796828667~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=604417efc5338eba7d859969f7386a71be3d0aa141a09536200e86a99823ef36/manifest.mpd?vcfilter=2e1d919a-c048-4eac-801c-210d30ec565b&",
         "keys": {
           "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
           "jwk": {
@@ -157,11 +157,11 @@
     },
     {
       "type": "customentity",
-      "_translationId": "f9981c1f-cf99-4625-87b8-5167488bd809",
-      "_entityId": "d1e1a026-aa01-43cb-b92f-1963a5545112",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/canada-v-italy-1st-innings",
-      "slug": "canada-v-italy-1st-innings",
-      "title": "Canada v Italy (1st Innings)",
+      "_translationId": "0d1c1590-d0e6-4687-97cc-202f81cac3e2",
+      "_entityId": "f5b3f5ad-0dd1-4185-b528-a6a5073cc7c2",
+      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/canada-v-italy-2nd-innings",
+      "slug": "canada-v-italy-2nd-innings",
+      "title": "Canada v Italy (2nd Innings)",
       "tags": [
         {
           "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
@@ -226,12 +226,12 @@
         }
       ],
       "fields": {
-        "videoId": "f9629d66-16fe-471c-b4a2-2fdc199893a2",
+        "videoId": "716dd9e3-6df0-48f4-b90b-82549b80150e",
         "workflow": "LIVE",
         "videoStatus": "Live",
-        "videoEstimatedDuration": "14400000",
+        "videoEstimatedDuration": "15600000",
         "v_has_data": true,
-        "scheduledStartTime": "2026-12-09T03:15:00Z",
+        "scheduledStartTime": "2026-12-09T06:55:00Z",
         "offer": "Registered",
         "type": "Event",
         "countryRestrictions": {
@@ -243,23 +243,23 @@
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
       "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-09T02:55:32.944Z",
-      "contentDate": "2026-11-17T11:34:01.474Z",
+      "lastUpdatedDate": "2026-12-09T06:54:49.665Z",
+      "contentDate": "2026-11-17T11:34:14.951Z",
       "featured": 0,
       "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match9 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/mt1dvdbmhfmlslgg5oea",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/mt1dvdbmhfmlslgg5oea",
-        "format": "png",
+        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match9",
+        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/rh8kqgekwasanz2ykxcb",
+        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/rh8kqgekwasanz2ykxcb",
+        "format": "jpg",
         "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match9-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match9-1"
+        "slug": "icc26-cwcq-play-off-nep-dec-match9",
+        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match9"
       },
       "entityCode": "video",
       "playback": {
         "Status_code": 302,
-        "create_date": "Wednesday, December 9, 2026, 8:34:27 AM",
-        "expire_date": "Wednesday, December 9, 2026, 4:34:29 PM",
+        "create_date": "Wednesday, December 9, 2026, 12:34:28 PM",
+        "expire_date": "Wednesday, December 9, 2026, 8:34:30 PM",
         "headers": [
           "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
           "Referer: https://www.icc-cricket.com/",
@@ -272,7 +272,7 @@
           }
         ],
         "is_redirect": true,
-        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796814269~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=2f03be5e438b56630f7b156b156ebf697de9066f1264450eb729f332af6d9c1a/manifest.mpd?vcfilter=f9629d66-16fe-471c-b4a2-2fdc199893a2&",
+        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796828670~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=e854254d321235b3f04c1a250d8ee2233d3096f14d91a8c640ff35d28305ffc7/manifest.mpd?vcfilter=716dd9e3-6df0-48f4-b90b-82549b80150e&",
         "keys": {
           "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
           "jwk": {
