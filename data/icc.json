@@ -2,10 +2,10 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "08:34:30 AM 09-12-2026",
-  "total_matches": 41,
+  "last_updated": "11:04:25 AM 09-12-2026",
+  "total_matches": 40,
   "live_matches": 2,
-  "upcoming_matches": 39,
+  "upcoming_matches": 38,
   "message": {
     "notice": "Headers are dynamic per stream. Please check the 'playback' field for specific 'licence' and 'headers'."
   },
@@ -3564,11 +3564,11 @@
     },
     {
       "type": "customentity",
-      "_translationId": "0052b949-27b9-483c-ad05-bcd8e8a3fb1d",
-      "_entityId": "d127a482-1732-45e9-a660-04ddda2ccf5b",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/namibia-v-united-arab-emirates-2nd-innings",
-      "slug": "namibia-v-united-arab-emirates-2nd-innings",
-      "title": "Namibia v United Arab Emirates (2nd Innings)",
+      "_translationId": "d4b04adf-c996-4a28-93e3-573462ec19a0",
+      "_entityId": "1c51ca4f-abb0-45be-ada0-e2f12ad5d54d",
+      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/nepal-v-kuwait-1st-innings-nepali",
+      "slug": "nepal-v-kuwait-1st-innings-nepali",
+      "title": "Nepal v Kuwait (1st Innings) (NEPALI)",
       "tags": [
         {
           "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
@@ -3592,86 +3592,6 @@
           },
           "fields": []
         },
-        {
-          "_translationId": "f7b08eca-ddf2-425c-9440-296da5c9480d",
-          "_entityId": "ec360921-7bce-4308-b120-9d6c86cfa3b4",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276111",
-          "title": "Namibia vs United Arab Emirates - Match 25 - 12/20/2026",
-          "slug": "match-276111",
-          "neutralSlug": "match-276111",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276111",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276111",
-            "teamA": "Namibia",
-            "teamB": "United Arab Emirates",
-            "teamAid": "20",
-            "teamBid": "21",
-            "teamAshort": "NAM",
-            "teamBshort": "UAE",
-            "stage": "League",
-            "matchDateLocal": "12/20/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 25",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "namibia-vs-united-arab-emirates",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "6740128f-ac71-42c2-a6c3-ad69ba21a08c",
-        "workflow": "LIVE",
-        "videoStatus": "Scheduled",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-20T07:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Ninad Jadhav",
-      "lastUpdatedDate": "2026-11-17T13:50:43.326Z",
-      "contentDate": "2026-11-17T13:50:43.326Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match25 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/okpzqjr5rtnmr6zymjna",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/okpzqjr5rtnmr6zymjna",
-        "format": "png",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match25-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match25-1"
-      },
-      "entityCode": "video"
-    },
-    {
-      "type": "customentity",
-      "_translationId": "d4b04adf-c996-4a28-93e3-573462ec19a0",
-      "_entityId": "1c51ca4f-abb0-45be-ada0-e2f12ad5d54d",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/nepal-v-kuwait-1st-innings-nepali",
-      "slug": "nepal-v-kuwait-1st-innings-nepali",
-      "title": "Nepal v Kuwait (1st Innings) (NEPALI)",
-      "tags": [
         {
           "_translationId": "d7d5f8f6-e250-46a8-927b-543fbbe2956a",
           "_entityId": "9e5b2be0-f657-4efd-87b5-680475a365f7",
@@ -3710,28 +3630,6 @@
             "externalTagType": "match"
           },
           "fields": []
-        },
-        {
-          "_translationId": "61c301cc-f0bd-461c-ba0a-9cb5ac69deef",
-          "_entityId": "a5d22cb7-1425-4278-80dd-0847f5f32448",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-6156",
-          "title": "ICC CWC League 2, 2023-27",
-          "slug": "tournament-6156",
-          "neutralSlug": "tournament-6156",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-6156",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "6156",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
         }
       ],
       "fields": {
@@ -3752,8 +3650,8 @@
         }
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Jenis Jesupaul",
-      "lastUpdatedDate": "2026-12-01T14:34:40.676Z",
+      "lastUpdatedBy": "Arihant  Badekar",
+      "lastUpdatedDate": "2026-12-09T03:12:10.072Z",
       "contentDate": "2026-12-01T14:34:40.676Z",
       "featured": 0,
       "thumbnail": {
@@ -3981,6 +3879,28 @@
       "title": "Nepal v Kuwait (2nd Innings) (NEPALI)",
       "tags": [
         {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
+        {
           "_translationId": "d7d5f8f6-e250-46a8-927b-543fbbe2956a",
           "_entityId": "9e5b2be0-f657-4efd-87b5-680475a365f7",
           "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276113",
@@ -4018,28 +3938,6 @@
             "externalTagType": "match"
           },
           "fields": []
-        },
-        {
-          "_translationId": "61c301cc-f0bd-461c-ba0a-9cb5ac69deef",
-          "_entityId": "a5d22cb7-1425-4278-80dd-0847f5f32448",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-6156",
-          "title": "ICC CWC League 2, 2023-27",
-          "slug": "tournament-6156",
-          "neutralSlug": "tournament-6156",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-6156",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "6156",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
         }
       ],
       "fields": {
@@ -4060,8 +3958,8 @@
         }
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Jenis Jesupaul",
-      "lastUpdatedDate": "2026-12-01T14:34:52.716Z",
+      "lastUpdatedBy": "Arihant  Badekar",
+      "lastUpdatedDate": "2026-12-09T03:13:05.273Z",
       "contentDate": "2026-12-01T14:34:52.716Z",
       "featured": 0,
       "thumbnail": {
