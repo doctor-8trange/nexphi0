@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "08:49:27 AM 10-12-2026",
+  "last_updated": "11:49:25 AM 10-12-2026",
   "total_matches": 34,
   "live_matches": 3,
   "upcoming_matches": 31,
@@ -30,6 +30,28 @@
       "slug": "nepal-v-united-arab-emirates-1st-innings-nepali",
       "title": "Nepal v United Arab Emirates (1st Innings) (NEPALI)",
       "tags": [
+        {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
         {
           "_translationId": "2acf7c02-bcb8-4e55-95f0-f3be9e5097a3",
           "_entityId": "d6b3981c-da8b-4f9d-8222-0c831f3c6c4a",
@@ -68,28 +90,6 @@
             "externalTagType": "match"
           },
           "fields": []
-        },
-        {
-          "_translationId": "61c301cc-f0bd-461c-ba0a-9cb5ac69deef",
-          "_entityId": "a5d22cb7-1425-4278-80dd-0847f5f32448",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-6156",
-          "title": "ICC CWC League 2, 2023-27",
-          "slug": "tournament-6156",
-          "neutralSlug": "tournament-6156",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-6156",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "6156",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
         }
       ],
       "fields": {
@@ -110,8 +110,8 @@
         }
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-10T03:01:12.59Z",
+      "lastUpdatedBy": "Arihant  Badekar",
+      "lastUpdatedDate": "2026-12-10T03:27:09.068Z",
       "contentDate": "2026-12-01T13:10:37.61Z",
       "featured": 0,
       "thumbnail": {
@@ -162,7 +162,7 @@
       "_entityId": "933cebf2-44ec-420c-8643-28702133dea7",
       "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/kuwait-v-namibai-1st-innings",
       "slug": "kuwait-v-namibai-1st-innings",
-      "title": "Kuwait v Namibai (1st Innings)",
+      "title": "Kuwait v Namibia (1st Innings)",
       "tags": [
         {
           "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
@@ -244,7 +244,7 @@
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
       "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-10T02:56:43.542Z",
+      "lastUpdatedDate": "2026-12-10T03:49:40.322Z",
       "contentDate": "2026-11-17T11:44:12.27Z",
       "featured": 0,
       "thumbnail": {
@@ -529,6 +529,109 @@
     },
     {
       "type": "customentity",
+      "_translationId": "7a7e4292-43f3-417b-bf35-5c3d5fb8ac46",
+      "_entityId": "09751ae6-0c3b-4f6b-ab68-0f22681421c8",
+      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/nepal-v-united-arab-emirates-2nd-innings-nepali",
+      "slug": "nepal-v-united-arab-emirates-2nd-innings-nepali",
+      "title": "Nepal v United Arab Emirates (2nd Innings) (NEPALI)",
+      "tags": [
+        {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
+        {
+          "_translationId": "2acf7c02-bcb8-4e55-95f0-f3be9e5097a3",
+          "_entityId": "d6b3981c-da8b-4f9d-8222-0c831f3c6c4a",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276097",
+          "title": "Nepal vs United Arab Emirates - Match 11 - 12/10/2026",
+          "slug": "match-276097",
+          "neutralSlug": "match-276097",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "match-276097",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "matchId": "276097",
+            "teamA": "Nepal",
+            "teamB": "United Arab Emirates",
+            "teamAid": "637",
+            "teamBid": "21",
+            "teamAshort": "NEP",
+            "teamBshort": "UAE",
+            "stage": "League",
+            "matchDateLocal": "12/10/2026",
+            "matchType": "ODI",
+            "matchNumber": "Match 11",
+            "seriesId": "15866",
+            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
+            "seriesType": "Tournament",
+            "tourId": "12806",
+            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "seoName": "nepal-vs-united-arab-emirates",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "match"
+          },
+          "fields": []
+        }
+      ],
+      "fields": {
+        "videoId": "089c05f8-bad6-49f0-b6e0-fbd8130c81c4",
+        "workflow": "LIVE",
+        "videoStatus": "Scheduled",
+        "videoEstimatedDuration": "15300000",
+        "v_has_data": true,
+        "scheduledStartTime": "2026-12-10T06:30:00Z",
+        "offer": "Registered",
+        "type": "Event",
+        "countryRestrictions": {
+          "listType": "blacklist",
+          "countries": [
+            "IN",
+            "NP"
+          ]
+        }
+      },
+      "createdBy": "icc-forge-diva-connector-worker-client",
+      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
+      "lastUpdatedDate": "2026-12-10T06:15:26.566Z",
+      "contentDate": "2026-12-01T13:10:39.702Z",
+      "featured": 0,
+      "thumbnail": {
+        "title": "image (12)",
+        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/s7uyhshkmwcpzts5pd80",
+        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/s7uyhshkmwcpzts5pd80",
+        "format": "png",
+        "overriddenFormats": [],
+        "slug": "image-12",
+        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/image-12"
+      },
+      "entityCode": "video"
+    },
+    {
+      "type": "customentity",
       "_translationId": "6e51b70b-67ca-4dcd-af7e-5ed60af1a3c3",
       "_entityId": "47954e0e-ad7f-4fc2-87b1-38b233f134f6",
       "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/kuwait-v-namibai-2nd-innings-nepali",
@@ -626,109 +729,6 @@
         "overriddenFormats": [],
         "slug": "match-12-nepali-commentary-2nd-innings",
         "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/match-12-nepali-commentary-2nd-innings"
-      },
-      "entityCode": "video"
-    },
-    {
-      "type": "customentity",
-      "_translationId": "7a7e4292-43f3-417b-bf35-5c3d5fb8ac46",
-      "_entityId": "09751ae6-0c3b-4f6b-ab68-0f22681421c8",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/nepal-v-united-arab-emirates-2nd-innings-nepali",
-      "slug": "nepal-v-united-arab-emirates-2nd-innings-nepali",
-      "title": "Nepal v United Arab Emirates (2nd Innings) (NEPALI)",
-      "tags": [
-        {
-          "_translationId": "2acf7c02-bcb8-4e55-95f0-f3be9e5097a3",
-          "_entityId": "d6b3981c-da8b-4f9d-8222-0c831f3c6c4a",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276097",
-          "title": "Nepal vs United Arab Emirates - Match 11 - 12/10/2026",
-          "slug": "match-276097",
-          "neutralSlug": "match-276097",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276097",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276097",
-            "teamA": "Nepal",
-            "teamB": "United Arab Emirates",
-            "teamAid": "637",
-            "teamBid": "21",
-            "teamAshort": "NEP",
-            "teamBshort": "UAE",
-            "stage": "League",
-            "matchDateLocal": "12/10/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 11",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "nepal-vs-united-arab-emirates",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "61c301cc-f0bd-461c-ba0a-9cb5ac69deef",
-          "_entityId": "a5d22cb7-1425-4278-80dd-0847f5f32448",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-6156",
-          "title": "ICC CWC League 2, 2023-27",
-          "slug": "tournament-6156",
-          "neutralSlug": "tournament-6156",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-6156",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "6156",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "089c05f8-bad6-49f0-b6e0-fbd8130c81c4",
-        "workflow": "LIVE",
-        "videoStatus": "Scheduled",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-10T07:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN",
-            "NP"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-01T13:10:39.702Z",
-      "contentDate": "2026-12-01T13:10:39.702Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "image (12)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/s7uyhshkmwcpzts5pd80",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/s7uyhshkmwcpzts5pd80",
-        "format": "png",
-        "overriddenFormats": [],
-        "slug": "image-12",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/image-12"
       },
       "entityCode": "video"
     },
@@ -843,6 +843,28 @@
       "title": "Nepal v Jersey (1st Innings) (NEPALI)",
       "tags": [
         {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
+        {
           "_translationId": "19d6a0ba-16a6-4f76-a41a-d366cdb4185b",
           "_entityId": "c1d69999-adce-4f0a-93d9-a75d76cf7c01",
           "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276099",
@@ -880,28 +902,6 @@
             "externalTagType": "match"
           },
           "fields": []
-        },
-        {
-          "_translationId": "61c301cc-f0bd-461c-ba0a-9cb5ac69deef",
-          "_entityId": "a5d22cb7-1425-4278-80dd-0847f5f32448",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-6156",
-          "title": "ICC CWC League 2, 2023-27",
-          "slug": "tournament-6156",
-          "neutralSlug": "tournament-6156",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-6156",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "6156",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
         }
       ],
       "fields": {
@@ -922,8 +922,8 @@
         }
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-01T13:26:54.962Z",
+      "lastUpdatedBy": "Arihant  Badekar",
+      "lastUpdatedDate": "2026-12-10T03:55:46.32Z",
       "contentDate": "2026-12-01T13:26:54.962Z",
       "featured": 0,
       "thumbnail": {
@@ -1048,6 +1048,28 @@
       "title": "Nepal v Jersey (2nd Innings) (NEPALI)",
       "tags": [
         {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
+        {
           "_translationId": "19d6a0ba-16a6-4f76-a41a-d366cdb4185b",
           "_entityId": "c1d69999-adce-4f0a-93d9-a75d76cf7c01",
           "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276099",
@@ -1085,28 +1107,6 @@
             "externalTagType": "match"
           },
           "fields": []
-        },
-        {
-          "_translationId": "61c301cc-f0bd-461c-ba0a-9cb5ac69deef",
-          "_entityId": "a5d22cb7-1425-4278-80dd-0847f5f32448",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-6156",
-          "title": "ICC CWC League 2, 2023-27",
-          "slug": "tournament-6156",
-          "neutralSlug": "tournament-6156",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-6156",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "6156",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
         }
       ],
       "fields": {
@@ -1127,8 +1127,8 @@
         }
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-01T13:26:54.993Z",
+      "lastUpdatedBy": "Arihant  Badekar",
+      "lastUpdatedDate": "2026-12-10T03:56:22.317Z",
       "contentDate": "2026-12-01T13:26:54.993Z",
       "featured": 0,
       "thumbnail": {
@@ -1253,6 +1253,28 @@
       "title": "Uganda v Kuwait (1st Innings) (NEPALI)",
       "tags": [
         {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
+        {
           "_translationId": "a5b89837-e35e-4fec-a1d2-1acad90c1d40",
           "_entityId": "1fae1f66-96d9-4da1-b1f9-cd5e3667ff5e",
           "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276101",
@@ -1290,28 +1312,6 @@
             "externalTagType": "match"
           },
           "fields": []
-        },
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
         }
       ],
       "fields": {
@@ -1332,7 +1332,7 @@
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
       "lastUpdatedBy": "Arihant  Badekar",
-      "lastUpdatedDate": "2026-12-04T02:20:09.914Z",
+      "lastUpdatedDate": "2026-12-10T04:02:04.124Z",
       "contentDate": "2026-12-04T02:20:09.914Z",
       "featured": 0,
       "thumbnail": {
@@ -1457,6 +1457,28 @@
       "title": "Uganda v Kuwait (2nd Innings) (NEPALI)",
       "tags": [
         {
+          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
+          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
+          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
+          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+          "slug": "tournament-15866",
+          "neutralSlug": "tournament-15866",
+          "externalSourceName": "cricket",
+          "externalSourceReference": {
+            "SourceId": "tournament-15866",
+            "SourceName": "cricket"
+          },
+          "extraData": {
+            "tournamentId": "15866",
+            "competitionType": "ODI International - m",
+            "competitionTypeId": "2",
+            "championshipId": "",
+            "championshipName": "",
+            "externalTagType": "tournament"
+          },
+          "fields": []
+        },
+        {
           "_translationId": "a5b89837-e35e-4fec-a1d2-1acad90c1d40",
           "_entityId": "1fae1f66-96d9-4da1-b1f9-cd5e3667ff5e",
           "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276101",
@@ -1494,28 +1516,6 @@
             "externalTagType": "match"
           },
           "fields": []
-        },
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
         }
       ],
       "fields": {
@@ -1536,7 +1536,7 @@
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
       "lastUpdatedBy": "Arihant  Badekar",
-      "lastUpdatedDate": "2026-12-04T02:20:21.993Z",
+      "lastUpdatedDate": "2026-12-10T04:02:46.51Z",
       "contentDate": "2026-12-04T02:20:21.993Z",
       "featured": 0,
       "thumbnail": {
