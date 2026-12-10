@@ -2,10 +2,10 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "12:04:31 PM 10-12-2026",
-  "total_matches": 34,
+  "last_updated": "12:19:24 PM 10-12-2026",
+  "total_matches": 33,
   "live_matches": 3,
-  "upcoming_matches": 31,
+  "upcoming_matches": 30,
   "message": {
     "notice": "Headers are dynamic per stream. Please check the 'playback' field for specific 'licence' and 'headers'."
   },
@@ -106,11 +106,12 @@
           "countries": [
             "IN"
           ]
-        }
+        },
+        "videoDuration": "PT3H40M11.963S"
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
       "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-10T03:49:40.322Z",
+      "lastUpdatedDate": "2026-12-10T06:47:40.613Z",
       "contentDate": "2026-11-17T11:44:12.27Z",
       "featured": 0,
       "thumbnail": {
@@ -3490,108 +3491,6 @@
         "overriddenFormats": [],
         "slug": "image-20",
         "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/image-20"
-      },
-      "entityCode": "video"
-    },
-    {
-      "type": "customentity",
-      "_translationId": "11d1e677-4f94-4c80-ab9a-c471df2ae6ad",
-      "_entityId": "d816ee11-3b25-4efa-8fca-431d76dc7f34",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/canada-v-uganda-2nd-innings",
-      "slug": "canada-v-uganda-2nd-innings",
-      "title": "Canada v Uganda (2nd Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "0b8bcef2-2c45-4826-a8fe-efb8adc980df",
-          "_entityId": "3f517de2-a675-477a-80d5-f478add2b7c3",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276112",
-          "title": "Canada vs Uganda - Match 28 - 12/21/2026",
-          "slug": "match-276112",
-          "neutralSlug": "match-276112",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276112",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276112",
-            "teamA": "Canada",
-            "teamB": "Uganda",
-            "teamAid": "12",
-            "teamBid": "29",
-            "teamAshort": "CAN",
-            "teamBshort": "UGA",
-            "stage": "League",
-            "matchDateLocal": "12/21/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 28",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "canada-vs-uganda",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "e8a2a594-095b-4d70-abb3-08f7b26a0fb4",
-        "workflow": "LIVE",
-        "videoStatus": "Scheduled",
-        "videoEstimatedDuration": "14400000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-21T07:15:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Ninad Jadhav",
-      "lastUpdatedDate": "2026-11-18T10:05:56.966Z",
-      "contentDate": "2026-11-17T13:56:05.52Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match28 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/mvvnmzrjzawqpi17eapj",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/mvvnmzrjzawqpi17eapj",
-        "format": "png",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match28-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match28-1"
       },
       "entityCode": "video"
     }
