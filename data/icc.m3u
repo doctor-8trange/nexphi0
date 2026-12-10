@@ -1,17 +1,7 @@
 #EXTM3U
-#DATE:- 10-12-2026 11:49
+#DATE:- 10-12-2026 12:04
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#EXTINF:-1 tvg-id="e06ec3c8-6622-4896-981b-0875662c3858" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/jtzgqonpscb2frmjamls" tvg-lang="English" group-title="Cricket",English | Nepal v United Arab Emirates (1st Innings) (NEPALI)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTVLCOPT:http-origin=https://www.icc-cricket.com
-#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796901567~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=03177964b3438e72ccefff578a508a879fa3f8fd7abbbe17a644f63efbe23567/manifest.mpd?vcfilter=e06ec3c8-6622-4896-981b-0875662c3858&
 #EXTINF:-1 tvg-id="9bf85fe2-6e31-434a-898b-12ded43c164c" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/wz2hj8gho9oilmukhmzu" tvg-lang="English" group-title="Cricket",English | Kuwait v Namibia (1st Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -22,7 +12,7 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796900668~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=8e34a1cb77253856b4712997e7ca8a6c30df3cc9503d862e37259d7b6af58289/manifest.mpd?vcfilter=9bf85fe2-6e31-434a-898b-12ded43c164c&
-#EXTINF:-1 tvg-id="b5470ff7-cd08-4a8f-97e8-c34c14e5db19" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/v1796130462/prd/pgrohixbdifgowtfdlpw" tvg-lang="English" group-title="Cricket",English | Nepal v United Arab Emirates (1st Innings)
+#EXTINF:-1 tvg-id="74ffcacf-b79b-4d33-9a73-2391b0dc402f" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/v1796130523/prd/khzqiflxtg51tvvmcfpf" tvg-lang="English" group-title="Cricket",English | Nepal v United Arab Emirates (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -31,4 +21,14 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796900671~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=54f1c5912a93344b493995b06aa82c165edf4060d12324c932d4d9fce5580f20/manifest.mpd?vcfilter=b5470ff7-cd08-4a8f-97e8-c34c14e5db19&
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796913271~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=0ac32a35863b34bb41348541a5cfb732d8f1c3530f9ee1928d3e43e833d360b5/manifest.mpd?vcfilter=74ffcacf-b79b-4d33-9a73-2391b0dc402f&
+#EXTINF:-1 tvg-id="089c05f8-bad6-49f0-b6e0-fbd8130c81c4" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/s7uyhshkmwcpzts5pd80" tvg-lang="English" group-title="Cricket",English | Nepal v United Arab Emirates (2nd Innings) (NEPALI)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTVLCOPT:http-origin=https://www.icc-cricket.com
+#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1796913268~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=458f27fb12853ede37e4672e1e6c92f3f4ac503dc344d9d81f72204864f4929d/manifest.mpd?vcfilter=089c05f8-bad6-49f0-b6e0-fbd8130c81c4&
