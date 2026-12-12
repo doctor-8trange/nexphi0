@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 12-12-2026 12:04
+#DATE:- 12-12-2026 12:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
 #EXTINF:-1 tvg-id="7fe19249-280e-4e41-b133-2b9d0697fd72" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/vz79fcvmi0dsgx7uzinz" tvg-lang="English" group-title="Cricket",English | Namibia v Canada (1st Innings)
@@ -12,16 +12,6 @@
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797073472~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=c6b20904ab48c22d2bd74891f50fb3b53397dfd6be95cb771f38d3b712072821/manifest.mpd?vcfilter=7fe19249-280e-4e41-b133-2b9d0697fd72&
-#EXTINF:-1 tvg-id="6d1ca6fc-df8b-460f-ba0f-9fe93d3b60ad" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/aanj7recguj2spycopm7" tvg-lang="English" group-title="Cricket",English | Nepal v Jersey (1st Innings)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTVLCOPT:http-origin=https://www.icc-cricket.com
-#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797073475~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=5610d437b1146ab7311f505197f73a5ac5584098de7b2c52b122469d6d31b26b/manifest.mpd?vcfilter=6d1ca6fc-df8b-460f-ba0f-9fe93d3b60ad&
 #EXTINF:-1 tvg-id="7c3607c1-f340-4586-a3dd-d91a32675d72" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/hlhge233pbris5clwekj" tvg-lang="English" group-title="Cricket",English | Nepal v Jersey (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
