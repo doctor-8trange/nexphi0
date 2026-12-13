@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "08:34:34 AM 13-12-2026",
+  "last_updated": "12:34:31 PM 13-12-2026",
   "total_matches": 22,
   "live_matches": 2,
   "upcoming_matches": 20,
@@ -157,11 +157,11 @@
     },
     {
       "type": "customentity",
-      "_translationId": "30506ba2-6c50-420b-97cd-b9aff7e10843",
-      "_entityId": "6132690c-8a81-46f6-835f-c4b9bec587ac",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/uganda-v-kuwait-1st-innings",
-      "slug": "uganda-v-kuwait-1st-innings",
-      "title": "Uganda v Kuwait (1st Innings)",
+      "_translationId": "1d23aa87-d9f8-44b0-aece-88bcb9bb0e76",
+      "_entityId": "61fc6f58-d759-4cfb-afc8-a4c4d313b48c",
+      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/uganda-v-kuwait-2nd-innings",
+      "slug": "uganda-v-kuwait-2nd-innings",
+      "title": "Uganda v Kuwait (2nd Innings)",
       "tags": [
         {
           "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
@@ -226,12 +226,12 @@
         }
       ],
       "fields": {
-        "videoId": "649469e0-eb65-4601-9b43-5ec923b610e4",
+        "videoId": "4952a1d6-05cd-4e45-86c6-178f562744e6",
         "workflow": "LIVE",
         "videoStatus": "Live",
-        "videoEstimatedDuration": "14400000",
+        "videoEstimatedDuration": "15240000",
         "v_has_data": true,
-        "scheduledStartTime": "2026-12-13T03:15:00Z",
+        "scheduledStartTime": "2026-12-13T07:01:00Z",
         "offer": "Registered",
         "type": "Event",
         "countryRestrictions": {
@@ -243,23 +243,23 @@
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
       "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-13T02:55:30.96Z",
-      "contentDate": "2026-11-17T13:26:57.335Z",
+      "lastUpdatedDate": "2026-12-13T07:00:23.303Z",
+      "contentDate": "2026-11-17T13:27:16.783Z",
       "featured": 0,
       "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match15",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/prt8p4qod10dgkq5upsk",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/prt8p4qod10dgkq5upsk",
+        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match15 (1)",
+        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/qzk2hj5btgvdamsrtw79",
+        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/qzk2hj5btgvdamsrtw79",
         "format": "png",
         "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match15",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match15"
+        "slug": "icc26-cwcq-play-off-nep-dec-match15-1",
+        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match15-1"
       },
       "entityCode": "video",
       "playback": {
         "Status_code": 302,
-        "create_date": "Sunday, December 13, 2026, 8:34:31 AM",
-        "expire_date": "Sunday, December 13, 2026, 4:34:32 PM",
+        "create_date": "Sunday, December 13, 2026, 12:34:26 PM",
+        "expire_date": "Sunday, December 13, 2026, 8:34:30 PM",
         "headers": [
           "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
           "Referer: https://www.icc-cricket.com/",
@@ -272,7 +272,7 @@
           }
         ],
         "is_redirect": true,
-        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797159872~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=b51e1b0cf39bfe6b973c46925472f21e377c218cb1ad92a3cb4c60697fb56aa5/manifest.mpd?vcfilter=649469e0-eb65-4601-9b43-5ec923b610e4&",
+        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797174270~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=398ee3c3101d7da6e80b7146af8747c113b90c52ee53f60b13fed1aae598c2e3/manifest.mpd?vcfilter=4952a1d6-05cd-4e45-86c6-178f562744e6&",
         "keys": {
           "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
           "jwk": {
