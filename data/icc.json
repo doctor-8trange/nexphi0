@@ -2,9 +2,9 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "12:04:33 PM 14-12-2026",
-  "total_matches": 19,
-  "live_matches": 3,
+  "last_updated": "02:19:24 PM 14-12-2026",
+  "total_matches": 18,
+  "live_matches": 2,
   "upcoming_matches": 16,
   "message": {
     "notice": "Headers are dynamic per stream. Please check the 'playback' field for specific 'licence' and 'headers'."
@@ -275,139 +275,6 @@
         ],
         "is_redirect": true,
         "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797258867~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=77b9b208a40f25620a506e39ca4c9e0c9bc8cca6aee88abaf117ae7baebabd5b/manifest.mpd?vcfilter=9ade87ab-5d51-4f74-8b23-b4ca3a00c1e9&",
-        "keys": {
-          "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-          "jwk": {
-            "keys": [
-              {
-                "kty": "oct",
-                "k": "mGn4BLoY1-UIy_94GCkiHA",
-                "kid": "Ob0wLN7tNxCon7AE0jKrZw"
-              }
-            ],
-            "type": "temporary"
-          }
-        }
-      }
-    },
-    {
-      "type": "customentity",
-      "_translationId": "cbc47860-62b8-4047-9f7f-1b1a77e7d208",
-      "_entityId": "76314d86-aceb-4562-a9f0-2a98433385f0",
-      "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/videos/jersey-v-namibia-2nd-innings",
-      "slug": "jersey-v-namibia-2nd-innings",
-      "title": "Jersey v Namibia (2nd Innings)",
-      "tags": [
-        {
-          "_translationId": "ae83d627-0064-4361-a583-310c55e523a0",
-          "_entityId": "ba9d94cc-5816-403e-9f15-94d596aee62e",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/tournament-15866",
-          "title": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-          "slug": "tournament-15866",
-          "neutralSlug": "tournament-15866",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "tournament-15866",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "tournamentId": "15866",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "tournament"
-          },
-          "fields": []
-        },
-        {
-          "_translationId": "fcb548b0-fe78-4022-85eb-357fdf3e09ee",
-          "_entityId": "0d2f85f5-bd0b-461c-b851-efc7affe114c",
-          "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/tags/match-276103",
-          "title": "Jersey vs Namibia - Match 18 - 12/14/2026",
-          "slug": "match-276103",
-          "neutralSlug": "match-276103",
-          "externalSourceName": "cricket",
-          "externalSourceReference": {
-            "SourceId": "match-276103",
-            "SourceName": "cricket"
-          },
-          "extraData": {
-            "matchId": "276103",
-            "teamA": "Jersey",
-            "teamB": "Namibia",
-            "teamAid": "1481",
-            "teamBid": "20",
-            "teamAshort": "JSY",
-            "teamBshort": "NAM",
-            "stage": "League",
-            "matchDateLocal": "12/14/2026",
-            "matchType": "ODI",
-            "matchNumber": "Match 18",
-            "seriesId": "15866",
-            "seriesName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "seriesShortName": "ICC CWC Qualifiers Playoff, 2026",
-            "seriesType": "Tournament",
-            "tourId": "12806",
-            "tourName": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-            "competitionType": "ODI International - m",
-            "competitionTypeId": "2",
-            "seoName": "jersey-vs-namibia",
-            "championshipId": "",
-            "championshipName": "",
-            "externalTagType": "match"
-          },
-          "fields": []
-        }
-      ],
-      "fields": {
-        "videoId": "cbaa940b-6bfb-465d-b9e2-47c85dd54a89",
-        "workflow": "LIVE",
-        "videoStatus": "Live",
-        "videoEstimatedDuration": "17100000",
-        "v_has_data": true,
-        "scheduledStartTime": "2026-12-14T06:30:00Z",
-        "offer": "Registered",
-        "type": "Event",
-        "countryRestrictions": {
-          "listType": "blacklist",
-          "countries": [
-            "IN"
-          ]
-        }
-      },
-      "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedDate": "2026-12-14T06:28:12.902Z",
-      "contentDate": "2026-11-17T13:36:54.628Z",
-      "featured": 0,
-      "thumbnail": {
-        "title": "ICC26_CWCQ-Play-off-NEP-DEC_Match18 (1)",
-        "templateUrl": "https://images.icc-cricket.com/image/upload/{formatInstructions}/prd/tr0o5beahe84wlulkphf",
-        "thumbnailUrl": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/tr0o5beahe84wlulkphf",
-        "format": "png",
-        "overriddenFormats": [],
-        "slug": "icc26-cwcq-play-off-nep-dec-match18-1",
-        "selfUrl": "https://dapi.icc-cricket.com/v2/content/en-gb/photos/icc26-cwcq-play-off-nep-dec-match18-1"
-      },
-      "entityCode": "video",
-      "playback": {
-        "Status_code": 302,
-        "create_date": "Monday, December 14, 2026, 12:04:28 PM",
-        "expire_date": "Monday, December 14, 2026, 8:04:30 PM",
-        "headers": [
-          "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
-          "Referer: https://www.icc-cricket.com/",
-          "Origin: https://www.icc-cricket.com"
-        ],
-        "audioTracks": [
-          {
-            "id": "primary",
-            "displayName": "English"
-          }
-        ],
-        "is_redirect": true,
-        "playbackUrl": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258870~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=c7d77bee40a89fc191ca080fe984c96fa384ff8b3643284c545c246e8245d81f/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89&",
         "keys": {
           "hex": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
           "jwk": {
