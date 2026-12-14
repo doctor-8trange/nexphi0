@@ -1,8 +1,8 @@
 #EXTM3U
-#DATE:- 14-12-2026 11:49
+#DATE:- 14-12-2026 12:04
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#EXTINF:-1 tvg-id="7e942b83-003c-4925-9326-f6bbe485d3e7" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/lpkanlaspc1onzykmse6" tvg-lang="English" group-title="Cricket",English | Nepal v Canada (1st Innings) (NEPALI)
+#EXTINF:-1 tvg-id="c7e717a7-e1dc-4a1f-859c-7045ce8e9928" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/rugbyspuicxpgsodii6g" tvg-lang="English" group-title="Cricket",English | Nepal v Canada (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -11,8 +11,8 @@
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797246268~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=bf677741b8da0134e7e8f98f2b0e79c8acc0fbe1aebca879d5f3a2f16587692c/manifest.mpd?vcfilter=7e942b83-003c-4925-9326-f6bbe485d3e7&
-#EXTINF:-1 tvg-id="b4bc04e3-7ae6-4da6-a83f-3b0a46475450" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/nqikwmj5omkumfhi6x4x" tvg-lang="English" group-title="Cricket",English | Jersey v Namibia (1st Innings)
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797258873~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=a7abfd4f6e56980b7e8f71e7c8d9a45e118843ebeb8073dfeef6307f77dfdfdf/manifest.mpd?vcfilter=c7e717a7-e1dc-4a1f-859c-7045ce8e9928&
+#EXTINF:-1 tvg-id="9ade87ab-5d51-4f74-8b23-b4ca3a00c1e9" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/ddwdcw2q6ox10vviwovc" tvg-lang="English" group-title="Cricket",English | Nepal v Canada (2nd Innings) (NEPALI)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -21,8 +21,8 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797246271~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=b6d00cd42d79308b658e79b8e2c0dd63add162fe461b50a67cb9296351fb11b3/manifest.mpd?vcfilter=b4bc04e3-7ae6-4da6-a83f-3b0a46475450&
-#EXTINF:-1 tvg-id="2ed87968-ab76-4f9e-ae44-7357aae4209d" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/ay4qt80lz8ixagf0hhtr" tvg-lang="English" group-title="Cricket",English | Nepal v Canada (1st Innings)
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797258867~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=77b9b208a40f25620a506e39ca4c9e0c9bc8cca6aee88abaf117ae7baebabd5b/manifest.mpd?vcfilter=9ade87ab-5d51-4f74-8b23-b4ca3a00c1e9&
+#EXTINF:-1 tvg-id="cbaa940b-6bfb-465d-b9e2-47c85dd54a89" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/tr0o5beahe84wlulkphf" tvg-lang="English" group-title="Cricket",English | Jersey v Namibia (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -31,4 +31,4 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797246274~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=4e3613916c1960df566878d31fd007051511dc8eeb171fb63a609c06c46faea5/manifest.mpd?vcfilter=2ed87968-ab76-4f9e-ae44-7357aae4209d&
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797258870~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=c7d77bee40a89fc191ca080fe984c96fa384ff8b3643284c545c246e8245d81f/manifest.mpd?vcfilter=cbaa940b-6bfb-465d-b9e2-47c85dd54a89&
