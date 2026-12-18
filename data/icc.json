@@ -2,7 +2,7 @@
   "Author": "DOCTOR STRANGE",
   "Telegram": "https://t.me/jitendraunatti_github",
   "name": "ICC Live Matches API",
-  "last_updated": "11:19:29 AM 18-12-2026",
+  "last_updated": "12:19:25 PM 18-12-2026",
   "total_matches": 8,
   "live_matches": 3,
   "upcoming_matches": 5,
@@ -499,9 +499,9 @@
         "videoId": "ff11cb22-dc89-4923-a1f3-74f1b5b592c0",
         "workflow": "LIVE",
         "videoStatus": "Scheduled",
-        "videoEstimatedDuration": "14400000",
+        "videoEstimatedDuration": "15300000",
         "v_has_data": true,
-        "scheduledStartTime": "2026-12-18T07:15:00Z",
+        "scheduledStartTime": "2026-12-18T07:00:00Z",
         "offer": "Registered",
         "type": "Event",
         "countryRestrictions": {
@@ -513,8 +513,8 @@
         }
       },
       "createdBy": "icc-forge-diva-connector-worker-client",
-      "lastUpdatedBy": "Arihant  Badekar",
-      "lastUpdatedDate": "2026-12-04T04:06:15.422Z",
+      "lastUpdatedBy": "icc-forge-diva-connector-worker-client",
+      "lastUpdatedDate": "2026-12-18T06:45:48.659Z",
       "contentDate": "2026-12-01T14:15:42.389Z",
       "featured": 0,
       "thumbnail": {
