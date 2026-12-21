@@ -1,17 +1,7 @@
 #EXTM3U
-#DATE:- 21-12-2026 11:49
+#DATE:- 21-12-2026 12:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#EXTINF:-1 tvg-id="9a2b426c-1cd5-4be5-8101-79925807b6a2" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/px4zfcgogweknb0kodaq" tvg-lang="English" group-title="Cricket",English | Nepal v Kuwait (1st Innings) (NEPALI)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTVLCOPT:http-origin=https://www.icc-cricket.com
-#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797851067~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=8ffd2f61e8e5b3fae619f11526c43be9db4bdf568f077bef7903881a9b2bbaaa/manifest.mpd?vcfilter=9a2b426c-1cd5-4be5-8101-79925807b6a2&
 #EXTINF:-1 tvg-id="421ed29b-76d2-4d03-b243-03d35de0a6a0" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/zp3nxtg7wtvuack9l09h" tvg-lang="English" group-title="Cricket",English | Canada v Uganda (1st Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -22,7 +12,7 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797851070~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=a757cfcfa128ec66cf63977ade3d1a586c7b34fc62f534a639d23930d5e83df0/manifest.mpd?vcfilter=421ed29b-76d2-4d03-b243-03d35de0a6a0&
-#EXTINF:-1 tvg-id="a7b18a6d-9660-44a2-8695-92189d0a00b6" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/gxlwgjcheoa37iewa2yq" tvg-lang="English" group-title="Cricket",English | Nepal v Kuwait (1st Innings)
+#EXTINF:-1 tvg-id="a1bd8ec3-2823-41d6-b043-bb484d508b48" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/pzcj3a0wdxxjwp9dszw8" tvg-lang="English" group-title="Cricket",English | Nepal v Kuwait (2nd Innings) (NEPALI)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -31,4 +21,14 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797851073~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=1c283db4e75b295e94e94052d638e71978c20f7d272369b48cf790c6545944dc/manifest.mpd?vcfilter=a7b18a6d-9660-44a2-8695-92189d0a00b6&
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797864568~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=abe6eaccec50a848f4a72af9f6a4b78c4e9b863662e09c06b4e70ee161a2e664/manifest.mpd?vcfilter=a1bd8ec3-2823-41d6-b043-bb484d508b48&
+#EXTINF:-1 tvg-id="0ce9001a-8fd0-49d8-9d05-2e071903eb72" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/tjohxtqkgeazbrfknpgo" tvg-lang="English" group-title="Cricket",English | Nepal v Kuwait (2nd Innings)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTVLCOPT:http-origin=https://www.icc-cricket.com
+#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797864571~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=1d0ed22d939b194ae7b65b2f6d2123efa53aaed1354f71e4763bd538dd36abee/manifest.mpd?vcfilter=0ce9001a-8fd0-49d8-9d05-2e071903eb72&
